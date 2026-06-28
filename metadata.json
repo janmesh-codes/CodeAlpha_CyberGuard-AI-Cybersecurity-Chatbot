@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuard AI",
+  "description": "An interactive, cybersecurity awareness landing page and AI-powered educational chatbot that helps users learn about phishing, password security, malware, and safe browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
